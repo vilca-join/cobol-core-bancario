@@ -1,0 +1,27 @@
+# Binarios y Ejecutables
+bin/
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+
+# Archivos de salida del proceso Batch (Resultados)
+# Es mejor no trackear los resultados de las corridas para no ensuciar el repo
+data/MAESTRO_ACTUALIZADO.DAT
+data/ERRORES.LOG
+
+# Temporales de compilación y GnuCOBOL
+*.lst
+*.int
+*.gnt
+*.idy
+
+# VS Code y Herramientas
+.vscode/
+.history/
+*.log
+
+# Archivos del Sistema
+Thumbs.db
+Desktop.ini

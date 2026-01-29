@@ -1,0 +1,13 @@
+name: cobol-core-bancario
+description: Configuración para Core Bancario Simulado
+version: 1.0.0
+author: Gemini
+propertyGroups:
+  - name: cobol-settings
+    language: cobol
+    libraries:
+      - name: copybooks
+        type: local
+        locations:
+          - "copy"
+    compilerOptions: "ar"
