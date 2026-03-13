@@ -23,31 +23,18 @@
        FILE SECTION.
        
        FD  MAESTRO-FILE.
-       01  REG-MAESTRO.
-           05  MST-ID                PIC 9(05).
-           05  MST-NOMBRE            PIC X(20).
-           05  MST-SALDO             PIC 9(10)V99.
-           05  MST-ESTADO            PIC X(01).
-               88 MST-ACTIVA         VALUE 'A'.
-               88 MST-BLOQUEADA       VALUE 'B'.
+       COPY "copy/FD_MAESTRO.CPY".
 
        FD  NEW-MAESTRO-FILE.
-       01  REG-NEW-MAESTRO.
-           05  NEW-MST-ID            PIC 9(05).
-           05  NEW-MST-NOMBRE        PIC X(20).
-           05  NEW-MST-SALDO         PIC 9(10)V99.
-           05  NEW-MST-ESTADO        PIC X(01).
+       COPY "copy/FD_MAESTRO.CPY" 
+            REPLACING ==REG-MAESTRO== BY ==REG-NEW-MAESTRO==
+                      ==MST-==         BY ==NEW-MST-==.
 
        FD  TRANS-FILE.
-       01  REG-TRANSACCION.
-           05  TX-ID-RAW             PIC 9(05).
-           05  TX-TIPO-OP            PIC X(01).
-               88 TX-DEPOSITO        VALUE 'D'.
-               88 TX-RETIRO          VALUE 'R'.
-           05  TX-MONTO-RAW          PIC 9(10)V99.
+       COPY "copy/FD_TRANS.CPY".
 
-       FD  ERROR-FILE.       
-       01  REG-ERROR             PIC X(61).
+       FD  ERROR-FILE.        
+       COPY "copy/FD_ERROR.CPY".
        
 
        WORKING-STORAGE SECTION.
